@@ -57,9 +57,12 @@ a:focus-visible{outline:2px solid #fff;outline-offset:3px;border-radius:4px}
 .menu__a.is-active{color:#f2f2f2}
 .menu__a.is-active::after,.menu__a:hover::after,.menu__a:focus-visible::after{transform:scaleX(1)}
 
-.art{position:relative;--ph:min(118vw,720px);height:calc(var(--ph) * .82);overflow:hidden;-webkit-mask-image:linear-gradient(#000 88%,transparent);mask-image:linear-gradient(#000 88%,transparent)}
+/* Fondo ilustrado: se ve completo (autobús rojo + personaje + camión).
+   Tablet: la lámina completa (1672×875). Celular: composición 980×875 que junta el autobús con el personaje. */
+.art{position:relative;height:calc(100cqw * .429);overflow:hidden;-webkit-mask-image:linear-gradient(#000 88%,transparent);mask-image:linear-gradient(#000 88%,transparent)}
 .art picture{display:contents}
-.art__plate{display:block;height:var(--ph);width:auto;max-width:none;margin-left:calc((100% - var(--ph) * 1.911) * .77)}
+.art__plate{display:block;width:100%;height:auto;max-width:none;margin:0}
+@media (max-width:699.98px){.art{height:calc(100cqw * .7475)}}
 
 .hero,.project,.tracks{position:relative;padding:0 22px;text-align:center}
 .hero{max-width:640px;margin-inline:auto}

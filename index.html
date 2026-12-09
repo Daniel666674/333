@@ -10,7 +10,8 @@
   <meta property="og:description" content="Un nuevo capítulo en mi historia…">
   <meta property="og:image" content="assets/img/plate-mobile.jpg">
   <link rel="preload" href="assets/img/plate.jpg" as="image" media="(min-width:1180px)">
-  <link rel="preload" href="assets/img/plate-mobile.jpg" as="image" media="(max-width:1179.98px)">
+  <link rel="preload" href="assets/img/plate-mobile.jpg" as="image" media="(min-width:700px) and (max-width:1179.98px)">
+  <link rel="preload" href="assets/img/plate-phone.jpg" as="image" media="(max-width:699.98px)">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -58,7 +59,8 @@
       <!-- Fondo ilustrado (sin texto) -->
       <div class="art" aria-hidden="true">
         <picture>
-          <source media="(max-width:1179.98px)" srcset="assets/img/plate-mobile.jpg">
+          <source media="(max-width:699.98px)" srcset="assets/img/plate-phone.jpg" width="980" height="875">
+          <source media="(max-width:1179.98px)" srcset="assets/img/plate-mobile.jpg" width="1672" height="875">
           <img class="art__plate" src="assets/img/plate.jpg" alt="" width="1672" height="875" decoding="async" fetchpriority="high">
         </picture>
       </div>
